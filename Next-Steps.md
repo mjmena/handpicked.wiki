@@ -1,0 +1,4 @@
+- [ ] Disable touch actions for mobile phones
+- [ ] Try acceleration and breathing again
+- [ ] Animation for winner (maybe fast spin and sparks, winner expands to background color)
+- [ ] Progress wheel for prepare step 
